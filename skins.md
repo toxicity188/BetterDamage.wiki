@@ -13,3 +13,4 @@ mythiclib_skin:
 If you are using MMO plugins, you can use it like mythiclib_skin, otherwise, use it like default_skin.
 
 There's not much to explain.
+
