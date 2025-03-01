@@ -39,3 +39,25 @@ Save the file as `img.png` and place it in the `BetterDamage/assets` folder.
 ![](https://i.imgur.com/Hcc87UC.png)
 
 ## images
+Now, we need to register the created image.
+
+Go to the BetterDamage/images folder and create a yml file with any name.
+
+I'll name mine tuto_image.yml
+
+![](https://i.imgur.com/wCLLPjr.png)
+
+
+```
+tuto_image:
+  file: "img.png"
+  space: 5
+```
+![](https://i.imgur.com/U6jbC5Y.png)
+
+The file field should point to the path of the image we just created, and space controls the spacing between characters.
+
+Negative values are also allowed.
+
+## effects
+
