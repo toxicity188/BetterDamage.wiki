@@ -1,2 +1,2 @@
 Welcome to the BetterDamage wiki!
-![](https://imgur.com/P0HIk1o)
+![](https://i.imgur.com/P0HIk1o.gif)
