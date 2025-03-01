@@ -6,8 +6,8 @@
 
 **/bd info [player]** - Checks the player's damage skin information.
 
-**/bd add [player> [skin]** - Adds a damage skin to the player.
+**/bd add [player] [skin]** - Adds a damage skin to the player.
 
-**/bd remove [player> [skin]** - Removes a damage skin from the player.
+**/bd remove [player] [skin]** - Removes a damage skin from the player.
 
 **/bd select [player] [skin]** - Applies a damage skin to the player.
