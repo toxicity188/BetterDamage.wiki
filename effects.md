@@ -51,4 +51,4 @@ default_effect:
     color: "#FFD800"
     ...
 ```
-[](https://camo.githubusercontent.com/2c05eec355cef02e04a1acc8f851ce234388d1096a197e179a1f49bb70e00766/68747470733a2f2f692e696d6775722e636f6d2f534546533558412e706e67)
+![image](https://github.com/user-attachments/assets/842c1043-afe0-4fbc-a991-2f1927f07ca8)
