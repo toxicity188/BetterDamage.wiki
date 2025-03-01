@@ -26,3 +26,18 @@ default_effect:
     ...
 ```
 The image ID set in [HERE](https://github.com/toxicity188/BetterDamage/wiki/images#images) is assigned to configure which image to display.
+
+## duration
+```
+default_effect:
+    duration: 20
+    ...
+```
+The duration for which the damage is displayed. (Unit: tick)
+
+
+
+
+
+
+
