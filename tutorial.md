@@ -92,3 +92,37 @@ tuto_effect:
 The damage will be displayed for 20 ticks and its position will be updated every 2 ticks.
 
 For the color, the image should be white, so be sure to try that later.
+
+## skins
+We're almost there.
+
+Just like we did earlier, create a yml file in the `BetterDamage/skins` folder and enter the following content.
+
+For more detailed information about the skins, refer to the comments in default_skin.yml later.
+
+```
+tuto_skin:
+  skins:
+    bukkit_damage: tuto_effect
+```
+!()[https://i.imgur.com/yIVST6Q.png]
+
+# End
+All settings are complete.
+
+Now, let's register with the default-skin and check it.
+
+Adjust the following options in BetterDamage/config.yml:
+```
+default-effect: none
+default-skin: tuto_skin
+```
+Since default-skin and default-effect cannot be used together, one of them should not be used.
+
+To deactivate, use a name that is not valid (e.g., none, blahblah).
+
+***
+
+Now, run `/bd reload` and reapply the resourcepack.
+
+!()[https://i.imgur.com/S9MIQn8.gif]
