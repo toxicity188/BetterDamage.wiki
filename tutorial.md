@@ -105,7 +105,7 @@ tuto_skin:
   skins:
     bukkit_damage: tuto_effect
 ```
-!()[https://i.imgur.com/yIVST6Q.png]
+![](https://i.imgur.com/yIVST6Q.png)
 
 # End
 All settings are complete.
@@ -125,4 +125,4 @@ To deactivate, use a name that is not valid (e.g., none, blahblah).
 
 Now, run `/bd reload` and reapply the resourcepack.
 
-!()[https://i.imgur.com/S9MIQn8.gif]
+![](https://i.imgur.com/S9MIQn8.gif)
