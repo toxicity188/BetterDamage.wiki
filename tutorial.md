@@ -91,7 +91,7 @@ tuto_effect:
 
 The damage will be displayed for 20 ticks and its position will be updated every 2 ticks.
 
-For the color, the image should be white, so be sure to try that later.
+The color option will only work if the image's color is in the white color range. For now, let's skip it and try it later.
 
 ## skins
 We're almost there.
