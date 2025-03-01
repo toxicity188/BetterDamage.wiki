@@ -25,4 +25,4 @@ default_effect:
     image: default_image
     ...
 ```
-The image ID set in [*HERE*](https://github.com/toxicity188/BetterDamage/wiki/images#images) is assigned.
+The image ID set in [HERE](https://github.com/toxicity188/BetterDamage/wiki/images#images) is assigned to configure which image to display.
