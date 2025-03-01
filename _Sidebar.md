@@ -3,6 +3,9 @@
 - [Commands](https://github.com/toxicity188/BetterDamage/wiki/Commands)
 - [Config](https://github.com/toxicity188/BetterDamage/wiki/Config)
 
+# Tutorial
+- [tutorial]
+
 # Features
 - [images](https://github.com/toxicity188/BetterDamage/wiki/images)
 - [effects](https://github.com/toxicity188/BetterDamage/wiki/effects)
