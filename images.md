@@ -4,6 +4,8 @@ Damage images are displayed in bitmap format, with each position fixed as [0 1 2
 The horizontal size of the image is fixed at 10 times the vertical size, and each character is allocated a vertical size.
 
 
+
+
 ![](https://i.imgur.com/0fM0pRb.png)
 
 For example, in the case of the default image, the vertical size is 32px and the horizontal size is 320px, with one character assigned every 32px.
