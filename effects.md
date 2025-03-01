@@ -79,6 +79,7 @@ default_effect:
 ```
 
 https://redmine.riddler.com.ar/projects/exp4j/wiki/Built_in_Functions
+
 The exp4j library is used, and most of the usage details are provided in the link.
 
 The parameter "t" represents the time tick that has passed since the damage was generated, while "r" refers to a random value between 0 and 1
