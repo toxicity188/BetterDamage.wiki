@@ -58,3 +58,27 @@ Both hex values and the colors listed below can be used.
 color type : `#hex, black, gold, gray, blue, green, aqua, red, yellow, white`
 
 ![image](https://github.com/user-attachments/assets/842c1043-afe0-4fbc-a991-2f1927f07ca8)
+
+## transformation
+```
+default_effect:
+    ...
+    transformation: #Transformation
+        position:
+            x: 0 #X-axis (left-right)
+            y: 1.5sin(t / 40 * pi) #Y-axis (up-down)
+            z: 0 #Z-axis (forward-backward)
+        rotation:
+            x: 60(r - 0.5)
+            z: 0
+            y: 60(r - 0.5)
+        scale: #1 to 0
+            x: cos(t / 40 * pi)
+            y: cos(t / 40 * pi)
+            z: cos(t / 40 * pi)
+```
+
+https://redmine.riddler.com.ar/projects/exp4j/wiki/Built_in_Functions
+The exp4j library is used, and most of the usage details are provided in the link.
+
+The parameter "t" represents the time tick that has passed since the damage was generated, while "r" refers to a random value between 0 and 1
