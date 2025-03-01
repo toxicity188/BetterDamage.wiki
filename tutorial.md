@@ -60,4 +60,35 @@ The file field should point to the path of the image we just created, and space 
 Negative values are also allowed.
 
 ## effects
+This part is crucial as it involves formulas, allowing for custom elements.
 
+However, for simplicity, let's just increase the font size and make the y value rise.
+
+Create a yml file in the `BetterDamage/effects` folder, just like you did with the images folder.
+
+Since you've set the image to tuto_image, let's input it like this:
+```
+tuto_effect:
+    image: tuto_image
+    duration: 20
+    interval: 2
+    color: "#FFFFFF"
+    transformation:
+        position:
+            x: 0
+            y: t * 0.1
+            z: 0
+        rotation:
+            x: 0
+            z: 0
+            y: 0
+        scale:
+            x: 3
+            y: 3
+            z: 3
+```
+![](https://i.imgur.com/qhtS4Ui.png)
+
+The damage will be displayed for 20 ticks and its position will be updated every 2 ticks.
+
+For the color, the image should be white, so be sure to try that later.
