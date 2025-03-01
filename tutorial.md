@@ -112,7 +112,7 @@ All settings are complete.
 
 Now, let's register with the default-skin and check it.
 
-Adjust the following options in BetterDamage/config.yml:
+Adjust the following options in `BetterDamage/config.yml`:
 ```
 default-effect: none
 default-skin: tuto_skin
