@@ -4,7 +4,7 @@
 - [Config](https://github.com/toxicity188/BetterDamage/wiki/Config)
 
 # Tutorial
-- [tutorial]
+- [tutorial](https://github.com/toxicity188/BetterDamage/wiki/tutorial)
 
 # Features
 - [images](https://github.com/toxicity188/BetterDamage/wiki/images)
