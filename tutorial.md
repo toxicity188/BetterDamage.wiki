@@ -16,7 +16,7 @@ pack-path: Nexo/pack/external_packs/BetterDamage
 
 I won’t be providing alternative methods, so you’ll need to handle them on your own.
 
-## start
+## Start
 ![](https://i.imgur.com/78XbQnx.png)
 
 The structure of this plugin is very simple.
