@@ -1,9 +1,6 @@
-BetterDamage is a resource-pack-based damage indicator plugin.
+# What is BetterDamage?
+BetterDamage is a resource-pack-based damage indicator plugin that allows server owners to fully customize damage display effects, apply unique damage skins for each player, and adjust position, rotation, and scale using formulas with packet-based display entities, all while maintaining optimal performance.
 
-It allows users to customize the display of damage indicators using formulas for position, rotation, scale, color, and more.
+it is also compatible with MMOCore and MMOItems, supporting separate displays for critical damage.
 
-Each player can have a unique damage skin applied.
-
-
-BetterDamage is compatible with MMOCore and MMOItems and supports separate displays for critical damage.
 ![](https://i.imgur.com/BCoo007.gif)
