@@ -35,9 +35,20 @@ default_effect:
 ```
 The duration for which the damage is displayed. (Unit: tick)
 
+## interval
+```
+default_effect:
+    interval: 2
+    ...
+```
+This is the time at which the damage position is updated. (Unit: tick)
 
+The minimum value is 1, and higher values may cause unnatural behavior but can save packets.
 
-
-
-
-
+## color
+```
+default_effect:
+    color: "#FFD800"
+    ...
+```
+()[https://camo.githubusercontent.com/2c05eec355cef02e04a1acc8f851ce234388d1096a197e179a1f49bb70e00766/68747470733a2f2f692e696d6775722e636f6d2f534546533558412e706e67]
