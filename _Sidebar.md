@@ -1,0 +1,4 @@
+# Home
+- [Home](https://github.com/toxicity188/BetterDamage/wiki)
+- [Commands](https://github.com/toxicity188/BetterDamage/wiki/Commands)
+- [Config](https://github.com/toxicity188/BetterDamage/wiki/Config)
