@@ -51,4 +51,10 @@ default_effect:
     color: "#FFD800"
     ...
 ```
+You can configure the color of the damage entity display.
+
+Both hex values and the colors listed below can be used.
+
+color type : <#hex>, <black>, <gold>, <gray>, <blue>, <green>, <aqua>, <red>, <yellow>, <white>
+
 ![image](https://github.com/user-attachments/assets/842c1043-afe0-4fbc-a991-2f1927f07ca8)
