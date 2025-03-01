@@ -28,12 +28,16 @@ If you don't want to use one, set a non-existent effect name.
 
 For example: none, BlahBlah.
 
+**When using the default-skin, do not use it.**
+
 ### default-skin
 This setting allows you to choose the default skin.
 
 If you don't want to use one, set a non-existent skin name.
 
 The difference from default-effect is that this is useful when using MMOItems or MMOCore.
+
+**When using the default-effect, do not use it.**
 
 ## database.yml
 ```
