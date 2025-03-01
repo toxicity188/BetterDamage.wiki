@@ -6,4 +6,4 @@
 # Features
 - [images](https://github.com/toxicity188/BetterDamage/wiki/images)
 - [effects]
-- [skins]
+- [skins](https://github.com/toxicity188/BetterDamage/wiki/skins)
