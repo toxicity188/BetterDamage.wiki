@@ -3,8 +3,7 @@ Damage images are displayed in bitmap format, with each position fixed as [0 1 2
 
 The horizontal size of the image is fixed at 10 times the vertical size, and each character is allocated a vertical size.
 
-
-
+***
 
 ![](https://i.imgur.com/0fM0pRb.png)
 
