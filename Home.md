@@ -1,3 +1,5 @@
+**This plugin requires a resourcepack. If you lack the necessary knowledge, consider purchasing it.**
+
 # What is BetterDamage?
 
 BetterDamage is a resource-pack-based damage indicator plugin.
